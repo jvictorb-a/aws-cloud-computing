@@ -25,7 +25,7 @@ Cada laboratório contém:
 | 03 | Amazon VPC - Sub-redes e Endereçamento IP | ✅ Concluído |
 | 04 | Roteamento e Conectividade em uma Amazon VPC | ✅ Concluído |
 | 05 | Criar sua VPC e Iniciar um Servidor Web | ✅ Concluído |
-| 07 | Reforço da Segurança de Sistemas com o Patch Manager via AWS Systems Manager |
+| 07 | Reforço da Segurança de Sistemas com o Patch Manager via AWS Systems Manager | ✅ Concluído |
 
 ---
 
