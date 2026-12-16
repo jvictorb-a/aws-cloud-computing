@@ -25,16 +25,24 @@ Cada laboratório contém:
 | 03 | Amazon VPC - Sub-redes e Endereçamento IP | ✅ Concluído |
 | 04 | Roteamento e Conectividade em uma Amazon VPC | ✅ Concluído |
 | 05 | Criar sua VPC e Iniciar um Servidor Web | ✅ Concluído |
+| 07 | Reforço da Segurança de Sistemas com o Patch Manager via AWS Systems Manager | ⏳ Em andamento (pendente print 6) |
 
 ---
 
 ## 🛠️ Tecnologias e Serviços
 
-### Computação
+### Computação e Gerenciamento
 
 - Amazon EC2
 - Amazon Linux
+- Windows Server
 - Apache HTTP Server (HTTPd)
+- AWS Systems Manager
+  - Patch Manager (Gerenciador de correções)
+  - Fleet Manager (Gerenciador de frotas)
+  - Run Command (Comando de execução)
+  - State Manager (Gerenciador de estados)
+- AWS IAM (IAM Roles)
 
 ### Redes
 
@@ -72,6 +80,10 @@ Cada laboratório contém:
 - Arquitetura de Redes na AWS
 - Comunicação com a Internet
 - Provisionamento de Servidor Web
+- Patch Management (Gerenciamento de Patches)
+- Patch Baselines (Linhas de Base de Patches)
+- Patch Groups e Tags EC2
+- Conformidade e Auditoria de Segurança (Compliance)
 
 ---
 
